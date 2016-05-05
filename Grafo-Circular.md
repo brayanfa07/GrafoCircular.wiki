@@ -13,4 +13,4 @@ Se pueden detectar patrones en forma similar a la técnica de coordenadas parale
 
 
 
-**Referencia Bibliográfica**
+##Referencia Bibliográfica
