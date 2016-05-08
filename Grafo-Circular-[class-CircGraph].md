@@ -73,3 +73,7 @@ Ejemplo:
 Para modificar los valores, se ingresan los valores en instancias de la clase **Relacion** como se mostraron en el ejemplo anterior.
 
 ##Referencia Bibliográfica
+
+[Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/1e477984524d61298aa7f3d94d2784d9)
+
+[Para acceder directamente al gráfico generado para el proyecto, dar clic aquí](http://bl.ocks.org/brayanfa07/raw/1e477984524d61298aa7f3d94d2784d9/)
