@@ -1,7 +1,7 @@
 ![](http://fotos.subefotos.com/63a6ed736fdbe8ee75c19c0055f9008fo.png)
 [Acceso a la imagen ampliada aquí](http://fotos.subefotos.com/63a6ed736fdbe8ee75c19c0055f9008fo.png)
 
-##Concepto##: 
+##Concepto 
 
 Los grafos circulares son un tipo de redes abstractas o dinámicas que no utilizan una localidad predefinida para posicionar los nodos. Se emplea la técnica de visualización circular donde los nodos son distribuidos alrededor de un círculo. Luego los nodos son unidos mediante los enlaces adecuados. Los nodos independientes forman círculos separados.
 Se pueden detectar patrones en forma similar a la técnica de coordenadas paralelas.
