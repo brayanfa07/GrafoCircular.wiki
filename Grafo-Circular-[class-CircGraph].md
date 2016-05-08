@@ -24,7 +24,7 @@ Se pueden detectar patrones en forma similar a la técnica de coordenadas parale
 
   > Group lineas;
 
- - [class Relacion] Esta clase define las relaciones que se usan para el grafo. 
+ - [class Relacion] Esta clase define las relaciones que se usan para el grafo.
 
 **Parámetros de configuración**
 
