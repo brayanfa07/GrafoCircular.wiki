@@ -5,10 +5,10 @@ Se pueden detectar patrones en forma similar a la técnica de coordenadas parale
 ##Antecedentes, implementación y parámetros de configuración
 
 
-**Antecedentes**: La clase CircGraph se basa en la clase **VisualStruct**, brindada por el profesor del curso, la cual es la que se emplea como base para generar las formas, por ejemplo, círculos, líneas, etiquetas, entre otros.
+ - **Antecedentes**: La clase CircGraph se basa en la clase **VisualStruct**, brindada por el profesor del curso, la cual es la que se emplea como base para generar las formas, por ejemplo, círculos, líneas, etiquetas, entre otros.
 
-**Implementación**: La implementación del sistema en Processing define, además de las clases de VisualStruct , se crean las clases **CircGraph** y la clase **Relacion**. Como características se mencionan:
- - [class CircGraph] Se definen los componentes que conforman un grafo circular, tales como el nodo, la etiqueta del nodo, la marca con color que indica el tipo de relación con otros nodos, las líneas de relación con otros nodos con color.
+ - **Implementación**: La implementación del sistema en Processing define, además de las clases de VisualStruct , se crean las clases **CircGraph** y la clase **Relacion**. Como características se mencionan:
+    - [class CircGraph] Se definen los componentes que conforman un grafo circular, tales como el nodo, la etiqueta del nodo, la marca con color que indica el tipo de relación con otros nodos, las líneas de relación con otros nodos con color.
 Parte del código que muestra la estructura básica de
   > float x,y,l;
 
@@ -24,10 +24,10 @@ Parte del código que muestra la estructura básica de
 
   > Group lineas;
 
- - [class Relacion] Esta clase define las relaciones que se usan para el grafo. Las relaciones se definen por medio de enlaces que conectan un nodo con otro nodo, o un nodo con varios nodos. Los atributos que implementa la clase **Relacion** son:
-    - concepto
-    - relacion
-    - lista de relaciones.
+    - [class Relacion] Esta clase define las relaciones que se usan para el grafo. Las relaciones se definen por medio de enlaces que conectan un nodo con otro nodo, o un nodo con varios nodos. Los atributos que implementa la clase **Relacion** son:
+       - concepto
+       - relacion
+       - lista de relaciones.
 
 Se definen como sigue:
 
@@ -37,7 +37,7 @@ Se definen como sigue:
   
   > public Object [] listaRelaciones;
 
-**Parámetros de configuración**
+ - **Parámetros de configuración**
 El funcionamiento del sistema se realiza con la definición de los valores que se van presentar en el grafo modificando elementos en el main, creando instancias de la clase **Relacion**.
 
 >  ArrayList <Relacion> relaciones = new ArrayList<Relacion>();
@@ -61,5 +61,6 @@ El funcionamiento del sistema se realiza con la definición de los valores que s
 >  
 >  Relacion r13 = new Relacion("Fotosintetizadores","comidos por",new Object[]{"Hervívoros","Omnívoros"});
 
+Para modificar los valores, se ingresan los valores en instancias de la clase **Relacion** como se mostraron en el ejemplo anterior.
 
 ##Referencia Bibliográfica
