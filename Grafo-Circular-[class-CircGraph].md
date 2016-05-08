@@ -11,11 +11,17 @@ Se pueden detectar patrones en forma similar a la técnica de coordenadas parale
  - [class CircGraph] Se definen los componentes que conforman un grafo circular, tales como el nodo, la etiqueta del nodo, la marca con color que indica el tipo de relación con otros nodos, las líneas de relación con otros nodos con color.
       
   > float x,y,l;
+
   > ArrayList<Relacion> relaciones;
+
   > ArrayList<String> etiquetasAux;
+
   > String [] etiquetas;
+
   > float [][] posiciones;
+
   > int[] nRelaciones;
+
   > Group lineas;
 
  - [class Relacion] Esta clase define las relaciones que se usan para el grafo. 
