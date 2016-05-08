@@ -40,6 +40,10 @@ Se definen como sigue:
  - **Parámetros de configuración**
 El funcionamiento del sistema se realiza con la definición de los valores que se van presentar en el grafo modificando elementos en el main, creando instancias de la clase **Relacion**.
 
+Ejemplo:
+
+![enter image description here](http://fotos.subefotos.com/d815a920aa79e02d60806c3b34f0040fo.png)
+
 >  ArrayList <Relacion> relaciones = new ArrayList<Relacion>();
   
 >  Relacion r01 = new Relacion("Cadena Alimenticia","formada por",new Object[]{"Consumidores","Productores","Agentes degradantes"});
