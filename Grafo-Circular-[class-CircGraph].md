@@ -24,7 +24,7 @@ Parte del código que muestra la estructura básica de
 
   > Group lineas;
 
- - [class Relacion] Esta clase define las relaciones que se usan para el grafo. Las relaciones se definen por medio de enlaces que conectan un nodo con otro nodo, o un nodo con varios nodos. Los atributos que implementa la clase **Relacion** son
+ - [class Relacion] Esta clase define las relaciones que se usan para el grafo. Las relaciones se definen por medio de enlaces que conectan un nodo con otro nodo, o un nodo con varios nodos. Los atributos que implementa la clase **Relacion** son:
     - concepto
     - relacion
     - lista de relaciones.
@@ -38,7 +38,28 @@ Se definen como sigue:
   > public Object [] listaRelaciones;
 
 **Parámetros de configuración**
+El funcionamiento del sistema se realiza con la definición de los valores que se van presentar en el grafo modificando elementos en el main, creando instancias de la clase **Relacion**.
 
+>  ArrayList <Relacion> relaciones = new ArrayList<Relacion>();
+  
+>  Relacion r01 = new Relacion("Cadena Alimenticia","formada por",new Object[]{"Consumidores","Productores","Agentes degradantes"});
+
+>  Relacion r02 = new Relacion("Consumidores","ejemplos",new Object[]{"Hervívoros","Carnívoros","Omnívoros"});
+>  
+
+>  Relacion r04 = new Relacion("Productores","ejemplos",new Object[]{"Fotosintetizadores"});
+
+>  Relacion r06 = new Relacion("Productores","usados por",new Object[]{"Desechos orgánicos"});
+>  
+>  Relacion r07 = new Relacion("Agentes degradantes","sintetizan",new Object[]{"Desechos orgánicos"});
+>  
+>  Relacion r10 = new Relacion("Carnívoros","comidos por",new Object[]{"Carnívoros"});
+>  
+>  Relacion r11 = new Relacion("Omnívoros","comidos por",new Object[]{"Carnívoros"});
+>  
+>  Relacion r12 = new Relacion("Fotosintetizadores","ejemplos",new Object[]{"Algas","Briofitas","Traqueofitas"});
+>  
+>  Relacion r13 = new Relacion("Fotosintetizadores","comidos por",new Object[]{"Hervívoros","Omnívoros"});
 
 
 ##Referencia Bibliográfica
