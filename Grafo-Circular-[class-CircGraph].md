@@ -5,9 +5,10 @@ Se pueden detectar patrones en forma similar a la técnica de coordenadas parale
 ##Antecedentes, implementación y parámetros de configuración
 
 
-**Antecedentes**: La clase GrafoCircular se basa en la clase **VisualStruct**, la cual es la que se emplea como base para generar las formas, por ejemplo, círculos, líneas, etiquetas, entre otros.
+**Antecedentes**: La clase CircGraph se basa en la clase **VisualStruct**, brindada por el profesor del curso, la cual es la que se emplea como base para generar las formas, por ejemplo, círculos, líneas, etiquetas, entre otros.
 
-**Implementación**: Se crea la clase **GrafoCircular**. Como características se mencionan:
+**Implementación**: La implementación del sistema en Processing define, además de las clases de VisualStruct , se crean las clases **CircGraph** y la clase **Relacion**. Como características se mencionan:
+ - Se definen los componentes que conforman un grafo circular, tales como el nodo, la etiqueta del nodo, la marca con color que indica el tipo de relación con otros nodos, las líneas de relación con otros nodos con color
 
 **Parámetros de configuración**
 
