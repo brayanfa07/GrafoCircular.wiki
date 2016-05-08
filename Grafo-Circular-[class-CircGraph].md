@@ -24,7 +24,8 @@ Parte del código que muestra la estructura básica de
 
   > Group lineas;
 
- - [class Relacion] Esta clase define las relaciones que se usan para el grafo. Las relaciones se definen por medio de enlaces que conectan un nodo con otro nodo, o un nodo con varios nodos. Los atributos que implementa la clase **Relacion** se definen como sigue:
+ - [class Relacion] Esta clase define las relaciones que se usan para el grafo. Las relaciones se definen por medio de enlaces que conectan un nodo con otro nodo, o un nodo con varios nodos. Los atributos que implementa la clase **Relacion** son concepto, relacion, lista de relaciones.
+Se definen como sigue:
 
   > public Object concepto;
   
