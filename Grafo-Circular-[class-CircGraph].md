@@ -49,6 +49,11 @@ Se definen como sigue:
   
   > public Object [] listaRelaciones;
 
+![](http://fotos.subefotos.com/642af5d353391ee8b76db49df3d9e684o.png)
+
+[Acceso a la imagen ampliada aquí](http://fotos.subefotos.com/642af5d353391ee8b76db49df3d9e684o.png)
+
+
  - **Parámetros de configuración**
 El funcionamiento del sistema se realiza con la definición de los valores que se van presentar en el grafo modificando elementos en el main, creando instancias de la clase **Relacion**.
 
