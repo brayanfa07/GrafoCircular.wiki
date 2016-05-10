@@ -1,4 +1,4 @@
-![](http://fotos.subefotos.com/63a6ed736fdbe8ee75c19c0055f9008fo.png)
+![](http://fotos.subefotos.com/938ddf0208d64545708b1dc4cfbcab3do.png)
 [Acceso a la imagen ampliada aquí](http://fotos.subefotos.com/63a6ed736fdbe8ee75c19c0055f9008fo.png)
 
 ##Concepto 
