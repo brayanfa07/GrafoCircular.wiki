@@ -30,6 +30,7 @@ Parte del código que muestra la estructura básica de
 
   > Group lineas;
 
+
 ![](http://fotos.subefotos.com/cd7349329afc05b44c51b0a15bce8a82o.png)
 
 [Acceso a la imagen ampliada aquí](http://fotos.subefotos.com/cd7349329afc05b44c51b0a15bce8a82o.png)
