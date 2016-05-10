@@ -70,7 +70,19 @@ Ejemplo:
 >  
 >  Relacion r13 = new Relacion("Fotosintetizadores","comidos por",new Object[]{"Hervívoros","Omnívoros"});
 
-Para modificar los valores, se ingresan los valores en instancias de la clase **Relacion** como se mostraron en el ejemplo anterior.
+Para modificar los valores, se ingresan los valores en instancias de la clase **Relacion** como se mostraron en el ejemplo anterior, o se ingresa una estructura siguiendo el formato expresado a continuación:
+
+>  String [][] edges = new String [][] {{"Esther","Dennis"},{"Esther","Claire"},
+
+>                                       {"Dennis","George"},{"Dennis","Claire"},
+
+>                                       {"Claire","Alice"},{"Claire","Frank"},
+
+>                                       {"George","Frank"},{"Frank","Alice"},{"Alice","Bob"}};
+
+
+
+>  ArrayList <Relacion> relaciones = relaciones1; // relaciones1 = ejemplo del profe -- relaciones2 = ejemplo del examen
 
 ##Referencia Bibliográfica
 
