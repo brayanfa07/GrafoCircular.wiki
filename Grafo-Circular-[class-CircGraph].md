@@ -82,9 +82,9 @@ La estructura crea un arreglo de arreglo de strings, en el cual se escribe el ti
 
 Para usar el ejemplo que se definió por parte de los estudiantes se debe cambiar la variable relaciones = relaciones[n], con n={1, 2}, ubicada en la línea 49 del archivo **"main.pde"**
 >  ArrayList <Relacion> relaciones = relaciones1; // relaciones1 = ejemplo del profe -- relaciones2 = ejemplo del examen
-
 ![](http://fotos.subefotos.com/8a574141cd951054adc66af940562fb4o.png)
 [Imagen de ejemplo aquí](http://fotos.subefotos.com/8a574141cd951054adc66af940562fb4o.png)
+
 ##Referencia Bibliográfica
 
 [Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/9e11432d3cae6fd2bb2f0d68ab32b439)
