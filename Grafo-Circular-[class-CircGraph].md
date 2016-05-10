@@ -74,6 +74,6 @@ Para modificar los valores, se ingresan los valores en instancias de la clase **
 
 ##Referencia Bibliográfica
 
-[Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/332949a302b92a1ce34b1a30a5f60fc5)
+[Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/9e11432d3cae6fd2bb2f0d68ab32b439)
 
-[Para acceder directamente al gráfico generado para el proyecto, dar clic aquí](http://bl.ocks.org/brayanfa07/raw/332949a302b92a1ce34b1a30a5f60fc5/)
+[Para acceder directamente al gráfico generado para el proyecto, dar clic aquí](http://bl.ocks.org/brayanfa07/raw/9e11432d3cae6fd2bb2f0d68ab32b439/)
