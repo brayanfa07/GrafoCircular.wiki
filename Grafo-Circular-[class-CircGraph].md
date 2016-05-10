@@ -82,6 +82,11 @@ Ejemplo:
 >  
 >  Relacion r13 = new Relacion("Fotosintetizadores","comidos por",new Object[]{"Hervívoros","Omnívoros"});
 
+![](http://fotos.subefotos.com/b9275d4a3a14d73b83a93fcd169d833ao.png)
+
+[Acceso a la imagen ampliada aquí](http://fotos.subefotos.com/b9275d4a3a14d73b83a93fcd169d833ao.png)
+
+
 Para modificar los valores, se ingresan los valores en instancias de la clase **Relacion** como se mostraron en el ejemplo anterior, o se ingresa una estructura siguiendo el formato expresado a continuación:
 
 
