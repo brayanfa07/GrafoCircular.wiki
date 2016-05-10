@@ -75,8 +75,10 @@ Para modificar los valores, se ingresan los valores en instancias de la clase **
 
 >  String [][] edges = new String [][] {{"Esther","Dennis"},{"Esther","Claire"},{"Dennis","George"},{"Dennis","Claire}, {"Claire","Alice"},{"Claire","Frank"},{"George","Frank"},{"Frank","Alice"},{"Alice","Bob"}};
 
+La estructura crea un arreglo de arreglo de strings, en el cual se escribe el tipo de relación que se quiera establecer en el grafo.
 
 
+Para usar el ejemplo que se definió por parte de los estudiantes se debe cambiar la variable relaciones = relaciones[n], con n={1, 2}, ubicada en la línea 49 del archivo **"main.pde"**
 >  ArrayList <Relacion> relaciones = relaciones1; // relaciones1 = ejemplo del profe -- relaciones2 = ejemplo del examen
 
 ##Referencia Bibliográfica
