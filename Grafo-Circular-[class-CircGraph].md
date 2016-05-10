@@ -29,12 +29,11 @@ Parte del código que muestra la estructura básica de
   > int[] nRelaciones;
 
   > Group lineas;
-
 ![](http://fotos.subefotos.com/cd7349329afc05b44c51b0a15bce8a82o.png)
 
 [Acceso a la imagen ampliada aquí](http://fotos.subefotos.com/cd7349329afc05b44c51b0a15bce8a82o.png)
 
- - [class Relacion] Esta clase define las relaciones que se usan para el grafo. Las relaciones se definen por medio de enlaces que conectan un nodo con otro nodo, o un nodo con varios nodos. Los atributos que implementa la clase **Relacion** son:
+  - [class Relacion] Esta clase define las relaciones que se usan para el grafo. Las relaciones se definen por medio de enlaces que conectan un nodo con otro nodo, o un nodo con varios nodos. Los atributos que implementa la clase **Relacion** son:
        - concepto
        - relacion
        - lista de relaciones.
