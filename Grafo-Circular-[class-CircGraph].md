@@ -73,13 +73,7 @@ Ejemplo:
 Para modificar los valores, se ingresan los valores en instancias de la clase **Relacion** como se mostraron en el ejemplo anterior, o se ingresa una estructura siguiendo el formato expresado a continuación:
 
 
->  String [][] edges = new String [][] {{"Esther","Dennis"},{"Esther","Claire"},
-
->                                       {"Dennis","George"},{"Dennis","Claire"},
-
->                                       {"Claire","Alice"},{"Claire","Frank"},
-
->                                       {"George","Frank"},{"Frank","Alice"},{"Alice","Bob"}};
+>  String [][] edges = new String [][] {{"Esther","Dennis"},{"Esther","Claire"},{"Dennis","George"},{"Dennis","Claire}, {"Claire","Alice"},{"Claire","Frank"},{"George","Frank"},{"Frank","Alice"},{"Alice","Bob"}};
 
 
 
