@@ -15,6 +15,7 @@ Se pueden detectar patrones en forma similar a la técnica de coordenadas parale
  - **Implementación**: La implementación del sistema en Processing define, además de las clases de VisualStruct , se crean las clases **CircGraph** y la clase **Relacion**. Como características se mencionan:
     - [class CircGraph] Se definen los componentes que conforman un grafo circular, tales como el nodo, la etiqueta del nodo, la marca con color que indica el tipo de relación con otros nodos, las líneas de relación con otros nodos con color.
 Parte del código que muestra la estructura básica de
+
   > float x,y,l;
 
   > ArrayList<Relacion> relaciones;
@@ -28,6 +29,9 @@ Parte del código que muestra la estructura básica de
   > int[] nRelaciones;
 
   > Group lineas;
+![](http://fotos.subefotos.com/cd7349329afc05b44c51b0a15bce8a82o.png)
+[Acceso a la imagen ampliada aquí](http://fotos.subefotos.com/cd7349329afc05b44c51b0a15bce8a82o.png)
+
 
     - [class Relacion] Esta clase define las relaciones que se usan para el grafo. Las relaciones se definen por medio de enlaces que conectan un nodo con otro nodo, o un nodo con varios nodos. Los atributos que implementa la clase **Relacion** son:
        - concepto
