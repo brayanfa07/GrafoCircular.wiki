@@ -74,6 +74,8 @@ Para modificar los valores, se ingresan los valores en instancias de la clase **
 
 
 >  String [][] edges = new String [][] {{"Esther","Dennis"},{"Esther","Claire"},{"Dennis","George"},{"Dennis","Claire}, {"Claire","Alice"},{"Claire","Frank"},{"George","Frank"},{"Frank","Alice"},{"Alice","Bob"}};
+![](http://fotos.subefotos.com/92eb2c60175bde50ffacbbde3d222560o.png)
+[Imagen de ejemplo aquí](http://fotos.subefotos.com/92eb2c60175bde50ffacbbde3d222560o.png)
 
 La estructura crea un arreglo de arreglo de strings, en el cual se escribe el tipo de relación que se quiera establecer en el grafo.
 
