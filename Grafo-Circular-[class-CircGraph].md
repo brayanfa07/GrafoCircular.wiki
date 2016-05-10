@@ -82,6 +82,7 @@ Para usar el ejemplo que se definió por parte de los estudiantes se debe cambia
 >  ArrayList <Relacion> relaciones = relaciones1; // relaciones1 = ejemplo del profe -- relaciones2 = ejemplo del examen
 
 ![](http://fotos.subefotos.com/8a574141cd951054adc66af940562fb4o.png)
+[Imagen de ejemplo aquí](http://fotos.subefotos.com/8a574141cd951054adc66af940562fb4o.png)
 ##Referencia Bibliográfica
 
 [Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/9e11432d3cae6fd2bb2f0d68ab32b439)
