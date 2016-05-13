@@ -7,7 +7,7 @@ Los grafos circulares son un tipo de redes abstractas o dinámicas que no utiliz
 Se pueden detectar patrones en forma similar a la técnica de coordenadas paralelas.
 
 *Antecedente histórico*:  El grafo circular posee sus inicios en el siglo XVIII, con el surgimiento de las nuevas formas gráficas para el análisis estadístico y la representación de datos tabulares usando tablas.
-Uno de los propulsores de las formas gráficas fue 
+
 
 ##Antecedentes, implementación y parámetros de configuración
 
@@ -16,7 +16,6 @@ Uno de los propulsores de las formas gráficas fue
  - **Implementación**: La implementación del sistema en Processing define, además de las clases de VisualStruct , se crean las clases **CircGraph** y la clase **Relacion**. Como características se mencionan:
 
 - [class CircGraph] Se definen los componentes que conforman un grafo circular, tales como el nodo, la etiqueta del nodo, la marca con color que indica el tipo de relación con otros nodos, las líneas de relación con otros nodos con color.
-Parte del código que muestra la estructura básica de
 
 
   > float x,y,l;
