@@ -6,9 +6,10 @@
 Los grafos circulares son un tipo de redes abstractas o dinámicas que no utilizan una localidad predefinida para posicionar los nodos. Se emplea la técnica de visualización circular donde los nodos son distribuidos alrededor de un círculo. Luego los nodos son unidos mediante los enlaces adecuados. Los nodos independientes forman círculos separados.
 Se pueden detectar patrones en forma similar a la técnica de coordenadas paralelas.
 
+*Antecedente histórico*:  
+
 
 ##Antecedentes, implementación y parámetros de configuración
-
 
  - **Antecedentes**: La clase CircGraph se basa en la clase **VisualStruct**, brindada por el profesor del curso, la cual es la que se emplea como base para generar las formas, por ejemplo, círculos, líneas, etiquetas, entre otros.
 
