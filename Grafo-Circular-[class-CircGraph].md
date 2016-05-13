@@ -6,8 +6,8 @@
 Los grafos circulares son un tipo de redes abstractas o dinámicas que no utilizan una localidad predefinida para posicionar los nodos. Se emplea la técnica de visualización circular donde los nodos son distribuidos alrededor de un círculo. Luego los nodos son unidos mediante los enlaces adecuados. Los nodos independientes forman círculos separados.
 Se pueden detectar patrones en forma similar a la técnica de coordenadas paralelas.
 
-*Antecedente histórico*:  
-
+*Antecedente histórico*:  El grafo circular posee sus inicios en el siglo XVIII, con el surgimiento de las nuevas formas gráficas para el análisis estadístico y la representación de datos tabulares usando tablas.
+Uno de los propulsores de las formas gráficas fue 
 
 ##Antecedentes, implementación y parámetros de configuración
 
